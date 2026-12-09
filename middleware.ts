@@ -15,7 +15,7 @@ function allowedUsers(): string[] {
 }
 export function middleware(req: NextRequest) {
   // Public Christmas card page — the only path exempt from the password.
-  if (req.nextUrl.pathname === "/xmas" || req.nextUrl.pathname === "/xmas.html") {
+  if (req.nextUrl.pathname === "/xmas" || req.nextUrl.pathname === "/xmas.html" || req.nextUrl.pathname === "/xmas-bells.mp3") {
     return NextResponse.next();
   }
   const password = process.env.APP_PASSWORD;
